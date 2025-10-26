@@ -1,9 +1,8 @@
-let resultado = parseFloat(prompt("Ingrese el resultado total a pagar:"));10
-function mostrarResultado(resultado) {
-    console.log("El total a pagar es: $" + resultado);
-    return doble(resultado);
+function mostrarResultado(numero) {
+  function calcularDoble(n) {
+    return n * 2;
+  }
+  const resultado = calcularDoble(numero);
+  console.log("El doble de " + numero + " es " + resultado);
 }
-function doble(valor) {
-    console.log("El doble del total es: $" + (valor * 2));
-    return valor * 2;
-}
+mostrarResultado(5);
